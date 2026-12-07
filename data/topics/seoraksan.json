@@ -1,7 +1,15 @@
 {
   "topic": "seoraksan",
-  "collectedAt": "2026-12-06T07:34:39.631Z",
+  "collectedAt": "2026-12-07T08:13:37.554Z",
   "items": [
+    {
+      "title": "춘천 닭갈비부터 백담사 템플스테이까지…BBC가 반한 강원의 매력",
+      "url": "https://www.kado.net/news/articleView.html?idxno=2089683",
+      "publishedAt": "2026-12-07",
+      "sourceId": "kado",
+      "sourceName": "강원도민일보",
+      "kind": "news"
+    },
     {
       "title": "[설악산] 설악산국립공원 탐방로 임시 출입 통제 공고",
       "url": "https://www.knps.or.kr/front/portal/open/pnewsDtl.do?menuNo=8000517&pnewsId=PNEWSM035603&searchParkId=120400&pnewsGrpCd=PNE01",
@@ -87,50 +95,50 @@
     {
       "sourceId": "knps",
       "status": "ok",
-      "attemptedAt": "2026-12-06T07:34:39.631Z",
-      "checkedAt": "2026-12-06T07:34:39.631Z",
+      "attemptedAt": "2026-12-07T08:13:37.554Z",
+      "checkedAt": "2026-12-07T08:13:37.554Z",
       "count": 8
     },
     {
       "sourceId": "kma",
       "status": "ok",
-      "attemptedAt": "2026-12-06T07:34:39.631Z",
-      "checkedAt": "2026-12-06T07:34:39.631Z",
+      "attemptedAt": "2026-12-07T08:13:37.554Z",
+      "checkedAt": "2026-12-07T08:13:37.554Z",
       "count": 0
     },
     {
       "sourceId": "kado",
       "status": "ok",
-      "attemptedAt": "2026-12-06T07:34:39.631Z",
-      "checkedAt": "2026-12-06T07:34:39.631Z",
-      "count": 0
+      "attemptedAt": "2026-12-07T08:13:37.554Z",
+      "checkedAt": "2026-12-07T08:13:37.554Z",
+      "count": 1
     },
     {
       "sourceId": "knps-blog",
       "status": "ok",
-      "attemptedAt": "2026-12-06T07:34:39.631Z",
-      "checkedAt": "2026-12-06T07:34:39.631Z",
+      "attemptedAt": "2026-12-07T08:13:37.554Z",
+      "checkedAt": "2026-12-07T08:13:37.554Z",
       "count": 2
     },
     {
       "sourceId": "knps-tv",
       "status": "ok",
-      "attemptedAt": "2026-12-06T07:34:39.631Z",
-      "checkedAt": "2026-12-06T07:34:39.631Z",
+      "attemptedAt": "2026-12-07T08:13:37.554Z",
+      "checkedAt": "2026-12-07T08:13:37.554Z",
       "count": 0
     },
     {
       "sourceId": "santayou",
       "status": "ok",
-      "attemptedAt": "2026-12-06T07:34:39.631Z",
-      "checkedAt": "2026-12-06T07:34:39.631Z",
+      "attemptedAt": "2026-12-07T08:13:37.554Z",
+      "checkedAt": "2026-12-07T08:13:37.554Z",
       "count": 0
     },
     {
       "sourceId": "sandasong",
       "status": "ok",
-      "attemptedAt": "2026-12-06T07:34:39.631Z",
-      "checkedAt": "2026-12-06T07:34:39.631Z",
+      "attemptedAt": "2026-12-07T08:13:37.554Z",
+      "checkedAt": "2026-12-07T08:13:37.554Z",
       "count": 0
     }
   ]
