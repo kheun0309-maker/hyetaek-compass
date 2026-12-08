@@ -3,7 +3,7 @@ title: '설악산 최근 소식 모음, 공식 공지·유튜브·블로그'
 description: '설악산국립공원 공지, 지역신문, 유튜브 산행 영상과 블로그 글을 게시일·출처와 함께 확인하세요. 교통·단풍 안내로 이어집니다.'
 category: travel
 date: '2026-10-05'
-updated: '2026-12-07'
+updated: '2026-12-08'
 tags:
   - 설악산
   - 국립공원
@@ -15,12 +15,13 @@ aiGenerated: false
 reviewed: false
 reviewMethod: source-feed
 ---
-설악산 여행 전에 확인할 공지, 신문 소식, 산행 영상과 블로그 글의 원문을 모았습니다. **2026-12-07 수집 기준**입니다. 제목과 게시일을 안내하며, 기사·영상 본문을 전재하거나 영상 속 장면을 현재 상황으로 단정하지 않습니다.
+설악산 여행 전에 확인할 공지, 신문 소식, 산행 영상과 블로그 글의 원문을 모았습니다. **2026-12-08 수집 기준**입니다. 제목과 게시일을 안내하며, 기사·영상 본문을 전재하거나 영상 속 장면을 현재 상황으로 단정하지 않습니다.
 
 [설악산 특집 한눈에 보기](/seoraksan) · [교통편 정리](/seoraksan-transport-guide) · [단풍·코스 안내](/seoraksan-autumn-guide)
 
 ## 공식 공지·기상 소식
 
+- 2026-12-08 · [설악산 비선대가는길 수목지도](https://www.knps.or.kr/front/portal/open/pnewsDtl.do?menuNo=8000517&pnewsId=PNEWSM035635&searchParkId=120400&pnewsGrpCd=PNE01) — 설악산국립공원
 - 2026-12-02 · [설악산 설악산국립공원 탐방로 임시 출입 통제 공고](https://www.knps.or.kr/front/portal/open/pnewsDtl.do?menuNo=8000517&pnewsId=PNEWSM035603&searchParkId=120400&pnewsGrpCd=PNE01) — 설악산국립공원
 - 2026-11-30 · [설악산 11. 30. 일일 산행 기상정보](https://www.knps.or.kr/front/portal/visit/visitCourseSubMain.do?menuNo=7020091&parkNavGb=epil_viewNews&parkId=120400&vnewsId=VNEWSM002258) — 설악산국립공원
 - 2026-11-26 · [설악산 11. 26. 일일 산행 기상정보](https://www.knps.or.kr/front/portal/visit/visitCourseSubMain.do?menuNo=7020091&parkNavGb=epil_viewNews&parkId=120400&vnewsId=VNEWSM002257) — 설악산국립공원
@@ -28,11 +29,10 @@ reviewMethod: source-feed
 - 2026-11-23 · [설악산 11. 23. 일일 산행 기상정보](https://www.knps.or.kr/front/portal/visit/visitCourseSubMain.do?menuNo=7020091&parkNavGb=epil_viewNews&parkId=120400&vnewsId=VNEWSM002248) — 설악산국립공원
 - 2026-11-20 · [설악산 11. 20. 일일 산행 기상정보](https://www.knps.or.kr/front/portal/visit/visitCourseSubMain.do?menuNo=7020091&parkNavGb=epil_viewNews&parkId=120400&vnewsId=VNEWSM002245) — 설악산국립공원
 - 2026-11-19 · [설악산 11. 19. 일일 산행 기상정보](https://www.knps.or.kr/front/portal/visit/visitCourseSubMain.do?menuNo=7020091&parkNavGb=epil_viewNews&parkId=120400&vnewsId=VNEWSM002244) — 설악산국립공원
-- 2026-11-06 · [설악산 자생식물증식장 CCTV 설치 행정예고](https://www.knps.or.kr/front/portal/open/pnewsDtl.do?menuNo=8000517&pnewsId=PNEWSM035366&searchParkId=120400&pnewsGrpCd=PNE01) — 설악산국립공원
 
 ## 신문·지역 소식
 
-- 2026-12-07 · [춘천 닭갈비부터 백담사 템플스테이까지…BBC가 반한 강원의 매력](https://www.kado.net/news/articleView.html?idxno=2089683) — 강원도민일보
+현재 수집 범위에서 날짜가 확인되는 최근 자료가 없습니다. 아래 특집에서 공식 채널과 검색 링크를 확인하세요.
 
 ## 최근 유튜브 산행 영상
 

@@ -1,14 +1,14 @@
 {
   "topic": "seoraksan",
-  "collectedAt": "2026-12-07T08:13:37.554Z",
+  "collectedAt": "2026-12-08T10:56:08.140Z",
   "items": [
     {
-      "title": "춘천 닭갈비부터 백담사 템플스테이까지…BBC가 반한 강원의 매력",
-      "url": "https://www.kado.net/news/articleView.html?idxno=2089683",
-      "publishedAt": "2026-12-07",
-      "sourceId": "kado",
-      "sourceName": "강원도민일보",
-      "kind": "news"
+      "title": "설악산 비선대가는길 수목지도",
+      "url": "https://www.knps.or.kr/front/portal/open/pnewsDtl.do?menuNo=8000517&pnewsId=PNEWSM035635&searchParkId=120400&pnewsGrpCd=PNE01",
+      "publishedAt": "2026-12-08",
+      "sourceId": "knps",
+      "sourceName": "설악산국립공원",
+      "kind": "official"
     },
     {
       "title": "[설악산] 설악산국립공원 탐방로 임시 출입 통제 공고",
@@ -75,14 +75,6 @@
       "kind": "official"
     },
     {
-      "title": "[설악산] 자생식물증식장 CCTV 설치 행정예고",
-      "url": "https://www.knps.or.kr/front/portal/open/pnewsDtl.do?menuNo=8000517&pnewsId=PNEWSM035366&searchParkId=120400&pnewsGrpCd=PNE01",
-      "publishedAt": "2026-11-06",
-      "sourceId": "knps",
-      "sourceName": "설악산국립공원",
-      "kind": "official"
-    },
-    {
       "title": "[설악산국립공원] 설악산, 대청봉 일출과 함께 가을빛 기암절경과 계곡을 즐기다",
       "url": "https://blog.naver.com/iloveknp/224458741368",
       "publishedAt": "2026-10-31",
@@ -95,50 +87,50 @@
     {
       "sourceId": "knps",
       "status": "ok",
-      "attemptedAt": "2026-12-07T08:13:37.554Z",
-      "checkedAt": "2026-12-07T08:13:37.554Z",
+      "attemptedAt": "2026-12-08T10:56:08.140Z",
+      "checkedAt": "2026-12-08T10:56:08.140Z",
       "count": 8
     },
     {
       "sourceId": "kma",
       "status": "ok",
-      "attemptedAt": "2026-12-07T08:13:37.554Z",
-      "checkedAt": "2026-12-07T08:13:37.554Z",
+      "attemptedAt": "2026-12-08T10:56:08.140Z",
+      "checkedAt": "2026-12-08T10:56:08.140Z",
       "count": 0
     },
     {
       "sourceId": "kado",
       "status": "ok",
-      "attemptedAt": "2026-12-07T08:13:37.554Z",
-      "checkedAt": "2026-12-07T08:13:37.554Z",
-      "count": 1
+      "attemptedAt": "2026-12-08T10:56:08.140Z",
+      "checkedAt": "2026-12-08T10:56:08.140Z",
+      "count": 0
     },
     {
       "sourceId": "knps-blog",
       "status": "ok",
-      "attemptedAt": "2026-12-07T08:13:37.554Z",
-      "checkedAt": "2026-12-07T08:13:37.554Z",
+      "attemptedAt": "2026-12-08T10:56:08.140Z",
+      "checkedAt": "2026-12-08T10:56:08.140Z",
       "count": 2
     },
     {
       "sourceId": "knps-tv",
       "status": "ok",
-      "attemptedAt": "2026-12-07T08:13:37.554Z",
-      "checkedAt": "2026-12-07T08:13:37.554Z",
+      "attemptedAt": "2026-12-08T10:56:08.140Z",
+      "checkedAt": "2026-12-08T10:56:08.140Z",
       "count": 0
     },
     {
       "sourceId": "santayou",
       "status": "ok",
-      "attemptedAt": "2026-12-07T08:13:37.554Z",
-      "checkedAt": "2026-12-07T08:13:37.554Z",
+      "attemptedAt": "2026-12-08T10:56:08.140Z",
+      "checkedAt": "2026-12-08T10:56:08.140Z",
       "count": 0
     },
     {
       "sourceId": "sandasong",
       "status": "ok",
-      "attemptedAt": "2026-12-07T08:13:37.554Z",
-      "checkedAt": "2026-12-07T08:13:37.554Z",
+      "attemptedAt": "2026-12-08T10:56:08.140Z",
+      "checkedAt": "2026-12-08T10:56:08.140Z",
       "count": 0
     }
   ]
