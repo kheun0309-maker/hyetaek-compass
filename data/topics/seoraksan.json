@@ -1,7 +1,15 @@
 {
   "topic": "seoraksan",
-  "collectedAt": "2026-12-13T13:28:51.972Z",
+  "collectedAt": "2026-12-14T14:06:42.838Z",
   "items": [
+    {
+      "title": "향로봉 128.1㎝·설악산 111.3㎝ ‘눈폭탄’…강원산지 최대 20㎝ 더 내린다",
+      "url": "https://www.kado.net/news/articleView.html?idxno=2091313",
+      "publishedAt": "2026-12-14",
+      "sourceId": "kado",
+      "sourceName": "강원도민일보",
+      "kind": "news"
+    },
     {
       "title": "[설악산국립공원] 초겨울 흘림골과 주전골",
       "url": "https://blog.naver.com/iloveknp/224509771745",
@@ -103,50 +111,50 @@
     {
       "sourceId": "knps",
       "status": "ok",
-      "attemptedAt": "2026-12-13T13:28:51.972Z",
-      "checkedAt": "2026-12-13T13:28:51.972Z",
+      "attemptedAt": "2026-12-14T14:06:42.838Z",
+      "checkedAt": "2026-12-14T14:06:42.838Z",
       "count": 8
     },
     {
       "sourceId": "kma",
       "status": "ok",
-      "attemptedAt": "2026-12-13T13:28:51.972Z",
-      "checkedAt": "2026-12-13T13:28:51.972Z",
+      "attemptedAt": "2026-12-14T14:06:42.838Z",
+      "checkedAt": "2026-12-14T14:06:42.838Z",
       "count": 0
     },
     {
       "sourceId": "kado",
       "status": "ok",
-      "attemptedAt": "2026-12-13T13:28:51.972Z",
-      "checkedAt": "2026-12-13T13:28:51.972Z",
-      "count": 0
+      "attemptedAt": "2026-12-14T14:06:42.838Z",
+      "checkedAt": "2026-12-14T14:06:42.838Z",
+      "count": 1
     },
     {
       "sourceId": "knps-blog",
       "status": "ok",
-      "attemptedAt": "2026-12-13T13:28:51.972Z",
-      "checkedAt": "2026-12-13T13:28:51.972Z",
+      "attemptedAt": "2026-12-14T14:06:42.838Z",
+      "checkedAt": "2026-12-14T14:06:42.838Z",
       "count": 3
     },
     {
       "sourceId": "knps-tv",
       "status": "ok",
-      "attemptedAt": "2026-12-13T13:28:51.972Z",
-      "checkedAt": "2026-12-13T13:28:51.972Z",
+      "attemptedAt": "2026-12-14T14:06:42.838Z",
+      "checkedAt": "2026-12-14T14:06:42.838Z",
       "count": 1
     },
     {
       "sourceId": "santayou",
       "status": "ok",
-      "attemptedAt": "2026-12-13T13:28:51.972Z",
-      "checkedAt": "2026-12-13T13:28:51.972Z",
+      "attemptedAt": "2026-12-14T14:06:42.838Z",
+      "checkedAt": "2026-12-14T14:06:42.838Z",
       "count": 0
     },
     {
       "sourceId": "sandasong",
       "status": "ok",
-      "attemptedAt": "2026-12-13T13:28:51.972Z",
-      "checkedAt": "2026-12-13T13:28:51.972Z",
+      "attemptedAt": "2026-12-14T14:06:42.838Z",
+      "checkedAt": "2026-12-14T14:06:42.838Z",
       "count": 0
     }
   ]
