@@ -1,7 +1,15 @@
 {
   "topic": "seoraksan",
-  "collectedAt": "2026-12-22T06:44:37.000Z",
+  "collectedAt": "2026-12-23T06:01:13.621Z",
   "items": [
+    {
+      "title": "설악산 에서만 볼수있는 겨울풍경/얼음꽃과 칼바람 그리고 운해/2026.12.22",
+      "url": "https://www.youtube.com/watch?v=IAn1yN_mlL0",
+      "publishedAt": "2026-12-23",
+      "sourceId": "santayou",
+      "sourceName": "산타유 Santayou",
+      "kind": "video"
+    },
     {
       "title": "대폭설 이후 설악산 개방 첫날[12월 19일]ㅣ눈사태와 압도적인 설경ㅣ천불동계곡(비선대 – 귀면암 – 오련폭포 – 양폭대피소 – 천당폭포)",
       "url": "https://www.youtube.com/watch?v=RhiWAasgpD8",
@@ -103,50 +111,50 @@
     {
       "sourceId": "knps",
       "status": "ok",
-      "attemptedAt": "2026-12-22T06:44:37.000Z",
-      "checkedAt": "2026-12-22T06:44:37.000Z",
+      "attemptedAt": "2026-12-23T06:01:13.621Z",
+      "checkedAt": "2026-12-23T06:01:13.621Z",
       "count": 8
     },
     {
       "sourceId": "kma",
       "status": "ok",
-      "attemptedAt": "2026-12-22T06:44:37.000Z",
-      "checkedAt": "2026-12-22T06:44:37.000Z",
+      "attemptedAt": "2026-12-23T06:01:13.621Z",
+      "checkedAt": "2026-12-23T06:01:13.621Z",
       "count": 0
     },
     {
       "sourceId": "kado",
       "status": "ok",
-      "attemptedAt": "2026-12-22T06:44:37.000Z",
-      "checkedAt": "2026-12-22T06:44:37.000Z",
+      "attemptedAt": "2026-12-23T06:01:13.621Z",
+      "checkedAt": "2026-12-23T06:01:13.621Z",
       "count": 0
     },
     {
       "sourceId": "knps-blog",
       "status": "ok",
-      "attemptedAt": "2026-12-22T06:44:37.000Z",
-      "checkedAt": "2026-12-22T06:44:37.000Z",
+      "attemptedAt": "2026-12-23T06:01:13.621Z",
+      "checkedAt": "2026-12-23T06:01:13.621Z",
       "count": 2
     },
     {
       "sourceId": "knps-tv",
-      "status": "error",
-      "attemptedAt": "2026-12-22T06:44:37.000Z",
-      "checkedAt": "2026-12-21T05:41:37.293Z",
+      "status": "ok",
+      "attemptedAt": "2026-12-23T06:01:13.621Z",
+      "checkedAt": "2026-12-23T06:01:13.621Z",
       "count": 1
     },
     {
       "sourceId": "santayou",
-      "status": "error",
-      "attemptedAt": "2026-12-22T06:44:37.000Z",
-      "checkedAt": "2026-12-21T05:41:37.293Z",
-      "count": 0
+      "status": "ok",
+      "attemptedAt": "2026-12-23T06:01:13.621Z",
+      "checkedAt": "2026-12-23T06:01:13.621Z",
+      "count": 1
     },
     {
       "sourceId": "sandasong",
       "status": "ok",
-      "attemptedAt": "2026-12-22T06:44:37.000Z",
-      "checkedAt": "2026-12-22T06:44:37.000Z",
+      "attemptedAt": "2026-12-23T06:01:13.621Z",
+      "checkedAt": "2026-12-23T06:01:13.621Z",
       "count": 1
     }
   ]
