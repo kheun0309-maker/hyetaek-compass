@@ -1,7 +1,23 @@
 {
   "topic": "seoraksan",
-  "collectedAt": "2027-01-01T06:56:04.807Z",
+  "collectedAt": "2027-01-02T06:17:20.284Z",
   "items": [
+    {
+      "title": "[설악산국립공원] 강풍 및 한파에 따른 동계산행 안전수칙 준수 안내",
+      "url": "https://www.knps.or.kr/front/portal/open/pnewsDtl.do?menuNo=8000517&pnewsId=PNEWSM035799&searchParkId=120400&pnewsGrpCd=PNE01",
+      "publishedAt": "2027-01-02",
+      "sourceId": "knps",
+      "sourceName": "설악산국립공원",
+      "kind": "official"
+    },
+    {
+      "title": "[설악산] 설악산 고지대 탐방로 입산마감 시간 임시 조정 안내(1.2.~1.3.)",
+      "url": "https://www.knps.or.kr/front/portal/open/pnewsDtl.do?menuNo=8000517&pnewsId=PNEWSM035795&searchParkId=120400&pnewsGrpCd=PNE01",
+      "publishedAt": "2027-01-01",
+      "sourceId": "knps",
+      "sourceName": "설악산국립공원",
+      "kind": "official"
+    },
     {
       "title": "설악산 겨울풍경",
       "url": "https://www.youtube.com/shorts/WSGm3z7RBl4",
@@ -97,71 +113,55 @@
       "sourceId": "knps",
       "sourceName": "설악산국립공원",
       "kind": "official"
-    },
-    {
-      "title": "[설악산] 11. 20. 일일 산행 기상정보",
-      "url": "https://www.knps.or.kr/front/portal/visit/visitCourseSubMain.do?menuNo=7020091&parkNavGb=epil_viewNews&parkId=120400&vnewsId=VNEWSM002245",
-      "publishedAt": "2026-11-20",
-      "sourceId": "knps",
-      "sourceName": "설악산국립공원",
-      "kind": "official"
-    },
-    {
-      "title": "[설악산] 11. 19. 일일 산행 기상정보",
-      "url": "https://www.knps.or.kr/front/portal/visit/visitCourseSubMain.do?menuNo=7020091&parkNavGb=epil_viewNews&parkId=120400&vnewsId=VNEWSM002244",
-      "publishedAt": "2026-11-19",
-      "sourceId": "knps",
-      "sourceName": "설악산국립공원",
-      "kind": "official"
     }
   ],
   "checks": [
     {
       "sourceId": "knps",
       "status": "ok",
-      "attemptedAt": "2027-01-01T06:56:04.807Z",
-      "checkedAt": "2027-01-01T06:56:04.807Z",
+      "attemptedAt": "2027-01-02T06:17:20.284Z",
+      "checkedAt": "2027-01-02T06:17:20.284Z",
       "count": 8
     },
     {
       "sourceId": "kma",
       "status": "ok",
-      "attemptedAt": "2027-01-01T06:56:04.807Z",
-      "checkedAt": "2027-01-01T06:56:04.807Z",
+      "attemptedAt": "2027-01-02T06:17:20.284Z",
+      "checkedAt": "2027-01-02T06:17:20.284Z",
       "count": 0
     },
     {
       "sourceId": "kado",
       "status": "ok",
-      "attemptedAt": "2027-01-01T06:56:04.807Z",
-      "checkedAt": "2027-01-01T06:56:04.807Z",
+      "attemptedAt": "2027-01-02T06:17:20.284Z",
+      "checkedAt": "2027-01-02T06:17:20.284Z",
       "count": 0
     },
     {
       "sourceId": "knps-blog",
       "status": "ok",
-      "attemptedAt": "2027-01-01T06:56:04.807Z",
-      "checkedAt": "2027-01-01T06:56:04.807Z",
+      "attemptedAt": "2027-01-02T06:17:20.284Z",
+      "checkedAt": "2027-01-02T06:17:20.284Z",
       "count": 2
     },
     {
       "sourceId": "knps-tv",
       "status": "error",
-      "attemptedAt": "2027-01-01T06:56:04.807Z",
+      "attemptedAt": "2027-01-02T06:17:20.284Z",
       "checkedAt": "2026-12-26T05:54:16.759Z",
       "count": 1
     },
     {
       "sourceId": "santayou",
       "status": "error",
-      "attemptedAt": "2027-01-01T06:56:04.807Z",
+      "attemptedAt": "2027-01-02T06:17:20.284Z",
       "checkedAt": "2026-12-26T05:54:16.759Z",
       "count": 2
     },
     {
       "sourceId": "sandasong",
       "status": "error",
-      "attemptedAt": "2027-01-01T06:56:04.807Z",
+      "attemptedAt": "2027-01-02T06:17:20.284Z",
       "checkedAt": "2026-12-24T06:05:44.702Z",
       "count": 1
     }
